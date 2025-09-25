@@ -1,0 +1,7 @@
+{
+    "ResourceGroup": "dev-flask-rg",
+    "AppServiceName": "dev-flask-app",
+    "ProjectPath": "C:\\Projects\\MyFlaskApp",
+    "PythonVersion": "3.10",
+    "WSLDistro": "Ubuntu-22.04"
+}

@@ -1,0 +1,7 @@
+{
+    "ResourceGroup": "my-flask-rg",
+    "AppServiceName": "my-flask-app",
+    "ProjectPath": "D:\\Factory\\nisca\\Flask_Test_App",
+    "PythonVersion": "3.10",
+    "WSLDistro": "Ubuntu-22.04"
+}
