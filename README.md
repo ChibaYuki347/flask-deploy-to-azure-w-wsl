@@ -151,7 +151,7 @@ PowerShell.exe -ExecutionPolicy Bypass -File ".\deploy-closed-app-sample.ps1" -P
 
 ## 🎯 動作確認
 
-デプロイ完了後、以下のURLでFlaskアプリにアクセスできます：
+デプロイ完了後、以下のようなURLでFlaskアプリにアクセスできます：
 
 - **メインページ**: https://my-flask-app.azurewebsites.net/
 - **ヘルスチェック**: https://my-flask-app.azurewebsites.net/health
@@ -276,9 +276,3 @@ Startup command set successfully!
 Complete deploy to App Service
 ====================================================
 ```
-
----
-
-**更新日**: 2025-09-25  
-**バージョン**: 1.0  
-**作成者**: Deploy Script Team
